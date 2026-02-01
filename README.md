@@ -28,7 +28,7 @@ Join our [Discord server](https://discord.gg/qVJBdPjr) to get help, share feedba
 ## Quick Start
 
 ```bash
-git clone https://github.com/Mng-dev-ai/claudex.git
+git clone https://github.com/realdev71/claudex.git
 cd claudex
 docker compose up -d
 ```
@@ -107,7 +107,7 @@ Automate recurring tasks with Celery workers.
 
 Configure providers in Settings → Providers after login.
 
-All providers use Claude Code under the hood. Non-Anthropic providers work through [Anthropic Bridge](https://github.com/Mng-dev-ai/anthropic-bridge), which translates Anthropic API calls to other providers.
+All providers use Claude Code under the hood. Non-Anthropic providers work through [Anthropic Bridge](https://github.com/realdev71/anthropic-bridge), which translates Anthropic API calls to other providers.
 
 ```
 ┌─────────────┐     ┌───────────────────┐     ┌───────────────────────┐
